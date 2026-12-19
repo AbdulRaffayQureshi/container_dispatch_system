@@ -1,6 +1,6 @@
 # Dispatch Log
 
-Generated: 2026-12-19 13:57 UTC
+Generated: 2026-12-19 19:38 UTC
 Active voyages: 12429
 
 | MMSI | Vessel | Destination | Lat | Lon | Speed (kn) | Blackout | Last Updated |
